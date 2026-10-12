@@ -6,5 +6,6 @@
 - [指令参考](Commands)
 - [技能与工具](Skills-and-Tools)
 - [架构与安全](Architecture)
+- [多文件长流程](Long-Workflows)
 - [测试与开发](Development)
 - [常见问题](Troubleshooting)
