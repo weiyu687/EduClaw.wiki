@@ -54,4 +54,4 @@ CLI 的 `/help advanced` 列出高级与兼容命令。以下为现有帮助原�
 /new /use /sessions /runs /events /status /interrupted /resume /approve-resume
 ```
 
-授权类、恢复类和重规划类命令需在 CLI 查看当前操作范围并按提示确认。GUI 的挂载不替代这些授权。
+高级恢复与重规划以 CLI 预览提示为准。GUI 支持文件与工具审批；技能挂载不授予执行权限。当前对话的审批模式优先于旧帮助中逐步确认的默认描述，工具禁用始终优先。
