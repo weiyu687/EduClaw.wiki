@@ -1,9 +1,10 @@
 # 指令参考
 
-在 GUI 输入 `/` 或打开“/ 指令说明”，可以搜索并选择指令。任务操作需要先选中任务；低风险步骤按权限自动推进，覆盖和代码执行仍需确认。
+在 GUI 输入 `/` 或打开“/ 指令说明”，可以搜索并选择指令。任务操作需要先选中任务；步骤按当前对话审批模式推进；平衡模式下覆盖和代码执行仍需确认，自主执行需用户明确授权。
 
 | 指令 | 用途 | 支持范围与说明 |
 | --- | --- | --- |
+| `/autonomy` | 审批模式 | CLI：CLI：/autonomy strict|balanced|autonomous；自主执行需要确认，仅作用于当前对话。 |
 | `/term` | 持续终端 | CLI：CLI：/term open 目录，/term agent ID 目标；支持 send/read/approve/interrupt/close/trust/revoke。 |
 | `/终端` | 终端与 Agent | GUI：在指定目录打开持续 PowerShell，直接输入命令或交给 Agent 连续工作；也支持单次审批。 |
 | `/terminal` | CLI 终端 | CLI：CLI 用法：/terminal {"cwd":"绝对目录","command":"命令","timeout_seconds":60}；再 /tool-approve 编号。 |
