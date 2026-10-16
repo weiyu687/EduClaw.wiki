@@ -3,6 +3,7 @@
 - [项目概览](Home)
 - [安装与启动](Getting-Started)
 - [GUI 使用指南](GUI-Guide)
+- [专家模式与检索](Expert-Mode)
 - [指令参考](Commands)
 - [技能与工具](Skills-and-Tools)
 - [架构与安全](Architecture)
