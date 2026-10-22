@@ -6,7 +6,7 @@ Skill 是 `SKILL.md` 中的工作方法与领域指导；Tool 是实际执行能
 
 [专家模式](Expert-Mode) 将已有技能、任务工具、提示词、专业流程与资料组合为可复用领域配置。工具仍须先完成可信契约/MCP 适配；配置不会安装未知工具或授予权限。
 
-![工具库与参数说明](../images/tools.png)
+![工具库与参数说明](https://raw.githubusercontent.com/wiki/weiyu687/EduClaw/assets/ui/tools.png)
 
 ## 当前工具分类
 
