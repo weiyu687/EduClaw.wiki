@@ -1,6 +1,6 @@
 # EduClaw 文档
 
-**对话、行动、验证，在一个本地工作台完成。** EduClaw 是通用的本地 AI Agent / harness，提供深色工作台和 CLI。
+使用本地工作台管理对话和任务，或将 Python 运行时嵌入自己的应用。两种方式分别配置数据目录和模型。
 
 ![普通对话工作台](https://raw.githubusercontent.com/wiki/weiyu687/EduClaw/assets/ui/chat.png)
 

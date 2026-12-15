@@ -8,7 +8,7 @@
 | `/library` | 资料库 | CLI：CLI：/library add 文件路径、search 问题、list、mount ID、unmount ID、remove ID；GUI 使用侧栏资料库。 |
 | `/memory` | 会话记忆 | CLI：CLI：/memory [检索词] 查看当前对话的摘要、预算和相关记忆。 |
 | `/expert` | 专家模式 | CLI：CLI：/expert list、use ID、off、show、status、import JSON路径、remove ID；GUI 使用侧栏专家模式。 |
-| `/autonomy` | 审批模式 | CLI：CLI：/autonomy strict|balanced|autonomous；自主执行需要确认，仅作用于当前对话。 |
+| `/autonomy` | 审批模式 | CLI：CLI：/autonomy strict\|balanced\|autonomous；自主执行需要确认，仅作用于当前对话。 |
 | `/term` | 持续终端 | CLI：CLI：/term open 目录，/term agent ID 目标；支持 send/read/approve/interrupt/close/trust/revoke。 |
 | `/终端` | 终端与 Agent | GUI：在指定目录打开持续 PowerShell，直接输入命令或交给 Agent 连续工作；也支持单次审批。 |
 | `/terminal` | CLI 终端 | CLI：CLI 用法：/terminal {"cwd":"绝对目录","command":"命令","timeout_seconds":60}；再 /tool-approve 编号。 |
@@ -31,7 +31,7 @@
 | `/tool-approve` | 确认工具步骤 | CLI：CLI 用法：/tool-approve 任务序号；查看参数并确认。 |
 | `/mcp-tools` | MCP 服务发现 | CLI：CLI 用法：/mcp-tools [配置文件]；连接标准 MCP 并列出工具。 |
 | `/tool-modes` | 查看工具权限 | CLI：CLI 查看与 GUI 共用的工具策略和工作目录。 |
-| `/tool-mode` | 设置工具权限 | CLI：CLI 用法：/tool-mode 工具名 auto|ask|deny；立即作用于两端。 |
+| `/tool-mode` | 设置工具权限 | CLI：CLI 用法：/tool-mode 工具名 auto\|ask\|deny；立即作用于两端。 |
 | `/帮助` | 指令说明 | GUI：查看全部指令及其支持范围。 |
 | `/允许` | 审批文件读取 | GUI：预览当前步骤的工具与准确文件路径，确认后读取一次。 |
 | `/拒绝` | 拒绝步骤 | CLI：在 CLI 拒绝当前步骤。 |
